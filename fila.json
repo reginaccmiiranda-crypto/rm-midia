@@ -15,5 +15,21 @@
    "botao_texto": "Quero meu CRM",
    "botao_url": "https://rmdesign-ia.lovable.app/briefings/crm"
   }
- }
+ },  {
+    "id": "2026-11-28-site-que-explica",
+    "video": "reels/2026-11-28-site-que-explica.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Seu site explica ou confunde? As 3 perguntas que ele precisa responder",
+    "legenda": "Seu site explica ou confunde? 👀\n\nQuem chega no seu site decide rápido. Antes de rolar a página, a pessoa precisa entender 3 coisas: o que você faz, para quem é e qual o próximo passo. Título claro, texto direto e um botão só fazem toda a diferença em sites e landing pages.\n\nAbre seu site agora: ele responde as 3? Me conta aqui nos comentários 👇\n\nComenta SITE que eu te mando o checklist no direct. Salva para revisar o seu e compartilha com quem está montando o site do negócio.\n\n#webdesign #sites #landingpage",
+    "publicar_as": "2026-11-28T19:00:00-03:00",
+    "estilo": "tipografia cinética (fluida, com interface interativa)",
+    "paleta": "preto e dourado",
+    "criado_em": "2026-11-28T07:36:10-03:00",
+    "gatilho": {
+      "palavra": "SITE",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💛 Aqui está o checklist rápido para o seu site:\n\n1. O título diz o que você faz, logo no topo?\n2. Fica claro para quem é o seu serviço ou produto?\n3. Existe UM botão principal mostrando o próximo passo (orçamento, WhatsApp, compra)?\n4. O texto é direto, sem jargão nem rodeio?\n5. O menu é enxuto e o site abre rápido no celular?\n\nSe alguma resposta foi \"não\", vale ajustar. E se quiser um site novo que já nasça assim, preenche o briefing no botão abaixo que eu te respondo pessoalmente. — Régina",
+      "botao_texto": "Quero meu site",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/site-institucional"
+    }
+  }
 ]
