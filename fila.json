@@ -1,21 +1,22 @@
 [
- {
-  "id": "2026-11-26-conversas-viram-crm",
-  "video": "reels/2026-11-26-conversas-viram-crm.mp4",
-  "conta": "rmdesign.dev",
-  "titulo": "Suas conversas podem virar um CRM",
-  "legenda": "Você ainda perde cliente porque esqueceu de responder? 👀\n\nCada conversa vira contato, entra num funil visual e o sistema te lembra de retornar. Contatos, funil, lembretes e relatórios num só lugar.\n\nQuantos orçamentos você já deixou esfriar no WhatsApp? Conta aqui 👇\n\nSalva pra lembrar e manda pra quem vive perdido nas mensagens.\n\nComenta CRM que eu te mando como ter o seu.\n\n#crm #automacao #vendas",
-  "publicar_as": "2026-11-26T19:00:00-03:00",
-  "estilo": "você sabia",
-  "paleta": "creme e terracota",
-  "criado_em": "2026-11-26T14:59:45+00:00",
-  "gatilho": {
-   "palavra": "CRM",
-   "dm_texto": "Oi {nome}! Que bom que você quer organizar seus clientes 🧡 Eu crio CRMs sob medida: cada conversa vira contato, funil de vendas e lembrete automático. Me conta um pouco do seu negócio no briefing que eu te passo a proposta:",
-   "botao_texto": "Quero meu CRM",
-   "botao_url": "https://rmdesign-ia.lovable.app/briefings/crm"
-  }
- },  {
+  {
+    "id": "2026-11-26-conversas-viram-crm",
+    "video": "reels/2026-11-26-conversas-viram-crm.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Suas conversas podem virar um CRM",
+    "legenda": "Você ainda perde cliente porque esqueceu de responder? 👀\n\nCada conversa vira contato, entra num funil visual e o sistema te lembra de retornar. Contatos, funil, lembretes e relatórios num só lugar.\n\nQuantos orçamentos você já deixou esfriar no WhatsApp? Conta aqui 👇\n\nSalva pra lembrar e manda pra quem vive perdido nas mensagens.\n\nComenta CRM que eu te mando como ter o seu.\n\n#crm #automacao #vendas",
+    "publicar_as": "2026-11-26T19:00:00-03:00",
+    "estilo": "você sabia",
+    "paleta": "creme e terracota",
+    "criado_em": "2026-11-26T14:59:45+00:00",
+    "gatilho": {
+      "palavra": "CRM",
+      "dm_texto": "Oi {nome}! Que bom que você quer organizar seus clientes 🧡 Eu crio CRMs sob medida: cada conversa vira contato, funil de vendas e lembrete automático. Me conta um pouco do seu negócio no briefing que eu te passo a proposta:",
+      "botao_texto": "Quero meu CRM",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/crm"
+    }
+  },
+  {
     "id": "2026-11-28-site-que-explica",
     "video": "reels/2026-11-28-site-que-explica.mp4",
     "conta": "rmdesign.dev",
@@ -30,6 +31,23 @@
       "dm_texto": "Oi, {nome}! Que bom que você comentou 💛 Aqui está o checklist rápido para o seu site:\n\n1. O título diz o que você faz, logo no topo?\n2. Fica claro para quem é o seu serviço ou produto?\n3. Existe UM botão principal mostrando o próximo passo (orçamento, WhatsApp, compra)?\n4. O texto é direto, sem jargão nem rodeio?\n5. O menu é enxuto e o site abre rápido no celular?\n\nSe alguma resposta foi \"não\", vale ajustar. E se quiser um site novo que já nasça assim, preenche o briefing no botão abaixo que eu te respondo pessoalmente. — Régina",
       "botao_texto": "Quero meu site",
       "botao_url": "https://rmdesign-ia.lovable.app/briefings/site-institucional"
+    }
+  },
+  {
+    "id": "2026-12-01-automatize-respostas",
+    "video": "reels/2026-12-01-automatize-respostas.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Pare de responder a mesma pergunta: 4 mensagens para automatizar",
+    "legenda": "Você ainda responde a mesma pergunta do cliente várias vezes por dia? 🔁\nBoas-vindas, confirmação de agendamento, lembrete de pagamento e envio de orçamento podem rodar sozinhos, ligados ao seu CRM.\nQual dessas tarefas mais toma o seu tempo hoje? Conta aqui 👇\nComenta AUTO que eu te mando o passo a passo. Salva e manda pra quem vive no copia e cola!\n#automacao #crm #pequenosnegocios",
+    "publicar_as": "2026-12-01T19:00:00-03:00",
+    "estilo": "neon HUD",
+    "paleta": "grafite e ciano",
+    "criado_em": "2026-12-01T07:59:41-03:00",
+    "gatilho": {
+      "palavra": "AUTO",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💙 Aqui vai o passo a passo: 1) liste as 4 mensagens que você mais repete (boas-vindas, confirmação de agendamento, lembrete de pagamento e orçamento); 2) escreva um modelo para cada uma; 3) defina o gatilho de cada envio (novo contato, horário marcado, vencimento, pedido de orçamento); 4) conecte tudo ao seu CRM para disparar sozinho. Se quiser que eu monte isso pra você, me conta sobre o seu negócio no briefing 👇",
+      "botao_texto": "Quero automatizar",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/automacoes"
     }
   }
 ]
