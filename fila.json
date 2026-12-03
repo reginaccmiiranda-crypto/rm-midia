@@ -60,5 +60,22 @@
     "estilo": "caderno editorial",
     "paleta": "verde-musgo e creme",
     "criado_em": "2026-12-02T07:37:19-03:00"
+  },
+  {
+    "id": "2026-12-03-logo-nao-e-identidade",
+    "video": "reels/2026-12-03-logo-nao-e-identidade.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Ter um logo não é ter identidade visual",
+    "legenda": "Ter um logo não é ter identidade visual. 👀\nO logo é só a assinatura: identidade visual é o sistema inteiro — cores, fontes, ícones e o jeito de aplicar tudo no site, no Instagram e no cartão. Sem esse sistema, cada peça parece de uma marca diferente.\nSua marca tem identidade ou só um logo? Conta aqui nos comentários.\nSalva pra revisar a sua marca e manda pra quem está criando a dela.\nComenta MARCA que eu te mando o briefing.\n#identidadevisual #branding #design",
+    "publicar_as": "2026-12-03T19:00:00-03:00",
+    "estilo": "você sabia",
+    "paleta": "azul-marinho e coral",
+    "criado_em": "2026-12-03T07:40:51-03:00",
+    "gatilho": {
+      "palavra": "MARCA",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💙 Aqui está o briefing de identidade visual da RM Design: em poucos minutos você me conta sobre a sua marca e eu te mostro o caminho para transformar o logo num sistema completo (cores, fontes, ícones e aplicações). Qualquer dúvida, me chama!",
+      "botao_texto": "Abrir briefing",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/identidade-visual"
+    }
   }
 ]
