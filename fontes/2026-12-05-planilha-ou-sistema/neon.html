@@ -1,0 +1,20 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>neon</title>
+<link rel="stylesheet" href="base.css">
+<style>
+:root{--y:#ff7aa8;--p:#ffd1e2;--w:#fff0f5}
+#stage{background:radial-gradient(ellipse at 50% 45%,#3a0a1c,#1c040d 65%,#0e0207)}
+.grid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,180,210,.14) 1.6px,transparent 2px);background-size:44px 44px;-webkit-mask:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+.H{font-family:Archivo;text-transform:uppercase;line-height:.92;white-space:nowrap;letter-spacing:-.01em}
+.gy{color:var(--y);text-shadow:0 0 10px rgba(255,122,168,.9),0 0 30px rgba(255,122,168,.7),0 0 70px rgba(255,122,168,.45)}
+.gw{color:var(--w);text-shadow:0 0 10px rgba(255,220,235,.9),0 0 30px rgba(255,120,170,.55),0 0 70px rgba(255,90,150,.35)}
+.gp{color:var(--p);text-shadow:0 0 10px rgba(255,209,226,.95),0 0 32px rgba(255,122,168,.7)}
+.mono{font-family:Mono;font-weight:500}
+.cap{position:absolute;left:70px;top:150px;font:600 38px Inter;color:#f8eef2}
+mark{background:var(--y);color:#2a0612;padding:0 .18em;box-shadow:0 0 18px rgba(255,122,168,.7)}
+.node{position:absolute;padding:20px 30px;border:3px solid var(--y);border-radius:14px;font:700 34px Mono;color:var(--y);text-shadow:0 0 10px rgba(255,122,168,.8);box-shadow:0 0 18px rgba(255,122,168,.6),inset 0 0 14px rgba(255,122,168,.2);background:rgba(30,5,14,.9);white-space:nowrap}
+.hud{position:absolute;font:500 22px Mono;color:rgba(255,230,240,.5);letter-spacing:.08em;z-index:60}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.75));pointer-events:none;z-index:59}
+.kara{position:absolute;left:60px;right:60px;top:1590px;text-align:center;font:800 54px Inter;color:#fff;z-index:70;text-shadow:0 3px 12px rgba(0,0,0,.9)}
+.kara .on{color:#2a0612 !important;color:#2a0612;background:var(--y);border-radius:10px;padding:0 .12em;text-shadow:none}
+</style></head><body><div id="stage"><div class="grid"></div><div class="vig"></div></div>
+<script src="core.js"></script><script src="words.js"></script><script src="neon.js"></script></body></html>
