@@ -88,5 +88,22 @@
     "estilo": "tipografia cinética",
     "paleta": "roxo e lima",
     "criado_em": "2026-12-04T07:37:15-03:00"
+  },
+  {
+    "id": "2026-12-05-planilha-ou-sistema",
+    "video": "reels/2026-12-05-planilha-ou-sistema.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Planilha demais? 3 sinais de que sua empresa precisa de um sistema",
+    "legenda": "Sua empresa vive de planilha? Presta atenção nestes 3 sinais. 👀\n\nInformação digitada em vários lugares, só uma pessoa sabe onde está cada coisa e o erro só aparece quando o cliente reclama: é hora de trocar a planilha por um sistema sob medida (CRM, SaaS ou automação).\n\nQual desses sinais você reconheceu aí? Conta nos comentários.\n\nComenta SISTEMA que eu te mando o caminho. Salva este post e manda para quem ainda vive de planilha.\n\n#sistemaparaempresas #automacao #rmdesign",
+    "publicar_as": "2026-12-05T19:00:00-03:00",
+    "estilo": "neon HUD",
+    "paleta": "vinho e rosa",
+    "criado_em": "2026-12-05T07:38:00-03:00",
+    "gatilho": {
+      "palavra": "SISTEMA",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💗 Se a planilha já virou bagunça por aí, o próximo passo é mapear o que sua empresa precisa num sistema. Preenche este briefing rapidinho que eu analiso e te mostro o caminho, sem compromisso.",
+      "botao_texto": "Quero meu sistema",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/saas"
+    }
   }
 ]
