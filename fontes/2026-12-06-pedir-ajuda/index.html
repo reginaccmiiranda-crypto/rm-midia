@@ -1,0 +1,82 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>caderno</title>
+<style>
+:root{--paper:#F3EBDD;--ink:#2B1D16;--ac:#C4623A;--mk:#F0B48F;--mute:#A8968A}
+html,body{margin:0}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--paper);font-family:Montserrat,sans-serif;color:var(--ink)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:20000px;
+ background-image:linear-gradient(rgba(43,29,22,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(43,29,22,.08) 2px,transparent 2px);background-size:54px 54px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(90,50,30,.22));pointer-events:none}
+#fio{position:absolute;left:92px;top:0;width:5px;background:var(--ac)}
+.pg{position:absolute;left:0;width:1080px;height:1920px}
+.cnt{position:absolute;left:150px;top:300px;background:var(--ink);color:var(--paper);font:600 30px monospace;padding:12px 28px;border-radius:99px;letter-spacing:.08em}
+.lbl{position:absolute;left:150px;top:390px;font:600 32px monospace;color:var(--ac);letter-spacing:.06em}
+.tbox{position:absolute;left:140px;right:90px;top:460px;background:#fff;padding:44px 46px;box-shadow:0 18px 40px rgba(80,45,25,.15);font:900 98px/1.02 Montserrat;text-transform:uppercase;letter-spacing:-.03em}
+.tape{position:absolute;width:150px;height:46px;background:rgba(196,98,58,.55);top:-20px}
+.tape.l{left:-40px;transform:rotate(-12deg)}.tape.r{right:-40px;transform:rotate(10deg)}
+.mk{position:relative;display:inline}
+.mk i{position:absolute;left:-6px;bottom:4px;height:44%;background:var(--mk);z-index:-1}
+.body{position:absolute;left:150px;right:100px;top:980px;font:500 58px/1.25 Montserrat}
+.ser{font:italic 600 64px Georgia,serif;color:var(--ac)}
+.item{display:flex;align-items:center;gap:30px;font:800 64px Montserrat;margin-bottom:40px}
+.box{width:70px;height:70px;border:6px solid var(--ink);border-radius:12px;display:flex;align-items:center;justify-content:center;background:#fff;flex:none}
+.box b{color:var(--ac);font-size:60px;line-height:1}
+.big{font:900 260px/1 Montserrat;color:var(--ac);letter-spacing:-.05em}
+.strike{position:absolute;left:-10px;right:-10px;top:50%;height:12px;background:var(--ac);transform-origin:left}
+#cap{position:absolute;left:70px;right:70px;top:1500px;text-align:center;font:800 60px/1.3 Montserrat}
+#cap span{display:inline-block;padding:0 10px;border-radius:10px;margin:0 2px}
+.ico{width:230px;height:230px;border-radius:50%;background:var(--ac);display:flex;align-items:center;justify-content:center;box-shadow:0 22px 0 #8f4326,0 40px 60px rgba(80,45,25,.25)}
+</style></head><body><div id="st"><div id="cam"><div id="fio"></div></div><div id="vig"></div><div id="cap"></div></div>
+<script>
+const W=window.WORDS||[];const DUR=window.DUR||28.5;
+const SVG={
+ q:'<svg width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M9 9a3 3 0 1 1 4 2.8c-.6.3-1 .9-1 1.6V14"/><circle cx="12" cy="18" r=".6" fill="#fff"/></svg>',
+ lock:'<svg width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
+ clock:'<svg width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+ pin:'<svg width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>',
+ door:'<svg width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 21h16M6 21V4h9v17M15 6l4 1v14"/><circle cx="12" cy="13" r=".7" fill="#fff"/></svg>',
+ mark:'<svg width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>'};
+const T=w=>{const x=W.find(v=>v[0].toLowerCase().startsWith(w.toLowerCase()));return x?x[1]:0};
+const ti=(i)=>W[i]?W[i][1]:0;
+// cenas: t = índice da palavra de início
+const S=[
+ {w:0,cnt:"DOMINGO",lbl:'"reflexão"',title:'Pedir <span class="mk"><i></i>ajuda</span>',body:'<div class="ser">era confessar que</div><div style="position:relative;display:inline-block;font:800 70px Montserrat;margin-top:20px">eu não sabia?<div class="strike" data-s="12"></div></div>',ico:"q"},
+ {w:13,cnt:"NA TECNOLOGIA",lbl:'"o que eu sentia"',title:'Isso me <span class="mk"><i></i>travou</span>',ico:"lock"},
+ {w:18,cnt:"HOJE",lbl:'"virada"',title:'Eu penso <span class="mk"><i></i>diferente</span>',body:'<div class="ser">uma boa pergunta…</div>',ico:"q"},
+ {w:22,cnt:"1/3",lbl:'"uma boa pergunta"',title:'Economiza <span class="mk"><i></i>horas</span>',ico:"clock"},
+ {w:27,cnt:"2/3",lbl:'"uma boa pergunta"',title:'Mostra onde você <span class="mk"><i></i>está</span>',ico:"pin"},
+ {w:31,cnt:"3/3",lbl:'"uma boa pergunta"',title:'Abre <span class="mk"><i></i>portas</span>',body:'<div class="ser">que estudar sozinha não abre</div>',ico:"door"},
+ {w:39,cnt:"MÉTODO",lbl:'"perguntar com contexto"',title:'Com <span class="mk"><i></i>contexto</span>',items:[[45,"O que tentei"],[48,"Onde travei"],[50,"O que espero"]]},
+ {w:53,cnt:"SUA VEZ",lbl:'"salva esse vídeo"',title:'Pergunta <span class="mk"><i></i>hoje</span>',body:'<div class="ser">e me conta aqui embaixo</div>',ico:"mark"}];
+const cam=document.getElementById('cam'),fio=document.getElementById('fio'),cap=document.getElementById('cap');
+S.forEach((s,i)=>{s.t=ti(s.w)-(i?0.15:0);if(i===0)s.t=0;const d=document.createElement('div');d.className='pg';d.style.top=(i*1920)+'px';
+ let h=`<div class="cnt">${s.cnt}</div><div class="lbl">${s.lbl}</div><div class="tbox"><div class="tape l"></div><div class="tape r"></div>${s.title}</div>`;
+ if(s.body)h+=`<div class="body">${s.body}</div>`;
+ if(s.items)h+=`<div class="body" style="top:1000px">${s.items.map(it=>`<div class="item" data-t="${it[0]}"><div class="box"><b>✓</b></div>${it[1]}</div>`).join('')}</div>`;
+ if(s.ico)h+=`<div class="ico" style="position:absolute;right:110px;top:${s.body?1180:1020}px">${SVG[s.ico]}</div>`;
+ d.innerHTML=h;cam.appendChild(d);s.el=d});
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),p=(t,a,b)=>cl((t-a)/(b-a)),eo=x=>1-Math.pow(1-x,3),eb=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+// legenda: frases por pontuação
+const L=[];let cur=[];W.forEach((w,i)=>{cur.push(i);if(/[.,:?!]$/.test(w[0])||cur.length>=5){L.push(cur);cur=[]}});if(cur.length)L.push(cur);
+window.SFX=[];S.forEach((s,i)=>{if(i)SFX.push([s.t,'whoosh']);SFX.push([s.t+.45,'pop']);(s.items||[]).forEach(it=>SFX.push([ti(it[0]),'click']))});SFX.push([S[0].t+ti(12)+.1,'pop']);SFX.push([S[7].t+.6,'ding']);
+function render(t){
+ let k=0;S.forEach((s,i)=>{if(t>=s.t)k=i});
+ const s=S[k],tr=eo(p(t,s.t,s.t+.38));const y=(k-1+tr)*1920;const yy=k===0?0:y;
+ cam.style.transform=`translateY(${-yy}px)`;cam.style.filter=k&&tr<1?`blur(${Math.sin(tr*Math.PI)*8}px)`:'none';
+ fio.style.height=(yy+600+ (t-s.t)*40)+'px';
+ S.forEach((q,i)=>{const L0=t-q.t;const e=q.el;const ent=(sel,a,f)=>e.querySelectorAll(sel).forEach(el=>f(el,eo(p(L0,a,a+.4))));
+  ent('.cnt',0,(el,v)=>{el.style.opacity=v;el.style.transform=`translateX(${(1-v)*-60}px)`});
+  ent('.lbl',.08,(el,v)=>{el.style.opacity=v});
+  ent('.tbox',.05,(el,v)=>{el.style.opacity=v;el.style.transform=`translateY(${(1-v)*80}px) rotate(${(1-v)*-2}deg)`});
+  e.querySelectorAll('.mk i').forEach(el=>{el.style.width=`calc(${eo(p(L0,.45,.85))*100}% + 12px)`});
+  ent('.body',.5,(el,v)=>{el.style.opacity=v;el.style.transform=`translateY(${(1-v)*40}px)`});
+  e.querySelectorAll('.ico').forEach(el=>{const v=eb(p(L0,.35,.85));el.style.opacity=cl(p(L0,.35,.5));el.style.transform=`scale(${.3+.7*v}) translateY(${Math.sin(t*2)*12}px) rotate(${Math.sin(t*1.3)*5}deg)`});
+  e.querySelectorAll('.strike').forEach(el=>{el.style.transform=`scaleX(${eo(p(t,ti(+el.dataset.s)+.1,ti(+el.dataset.s)+.5))})`});
+  e.querySelectorAll('.item').forEach(el=>{const a=ti(+el.dataset.t);const v=eo(p(t,a-.1,a+.25));el.style.opacity=.15+.85*v;el.querySelector('b').style.opacity=v;el.style.transform=`translateX(${(1-v)*30}px)`});
+ });
+ // legenda
+ let li=-1;L.forEach((l,i)=>{if(t>=W[l[0]][1]-.05)li=i});
+ if(li<0||t>W[L[li].at(-1)][2]+1.2){cap.innerHTML='';return}
+ cap.innerHTML=L[li].map(i=>{const w=W[i];const on=t>=w[1]&&t<w[2]+.05,said=t>=w[2];return `<span style="background:${on?'var(--mk)':'transparent'};color:${on||said?'var(--ink)':'var(--mute)'}">${w[0]}</span>`}).join('');
+}
+window.__seek=render;render(0);window.ready=true;
+</script></body></html>
