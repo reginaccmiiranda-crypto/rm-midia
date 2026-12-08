@@ -135,8 +135,8 @@
     "titulo": "Ninguém clica no botão? 3 ajustes na sua landing page",
     "legenda": "Sua landing page tem visita, mas ninguém clica no botão? 👀\nTrês ajustes simples de conversão: um botão só com uma ação clara, um verbo que mostra o ganho (adeus, \"Enviar\") e o botão repetido depois de cada prova.\nQual desses a sua página ainda não tem? Conta aqui 👇\nSalva para revisar a sua e manda para quem está criando um site.\nQuer que a gente revise a sua? Comenta LANDING que eu te mando o briefing.\n#landingpage #webdesign #conversao",
     "publicar_as": "2026-12-08T19:00:00-03:00",
-    "estilo": "tipografia cinética",
-    "paleta": "preto e dourado",
+    "estilo": "vidro escuro (guia de motion)",
+    "paleta": "paleta RM: quase-preto, dourado e creme",
     "criado_em": "2026-12-08T07:36:47-03:00",
     "gatilho": {
       "palavra": "LANDING",
@@ -144,6 +144,6 @@
       "botao_texto": "Abrir briefing",
       "botao_url": "https://rmdesign-ia.lovable.app/briefings/landing-page"
     },
-    "versao": 2
+    "versao": 3
   }
 ]
