@@ -143,6 +143,7 @@
       "dm_texto": "Oi, {nome}! Que bom que você comentou 💛 Aqui está o briefing de landing page: em poucos minutos você me conta o objetivo da página, o público e a ação principal, e eu analiso o botão, o texto e a estrutura para a sua página converter mais.",
       "botao_texto": "Abrir briefing",
       "botao_url": "https://rmdesign-ia.lovable.app/briefings/landing-page"
-    }
+    },
+    "versao": 2
   }
 ]

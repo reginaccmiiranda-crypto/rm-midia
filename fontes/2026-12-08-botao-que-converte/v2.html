@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>kinetic</title>
+<link rel="stylesheet" href="base.css">
+<style>
+:root{}
+.K{font-family:Anton;line-height:.84;text-transform:uppercase;letter-spacing:-.005em;white-space:nowrap}
+.W{font-family:Archivo;line-height:.9;text-transform:uppercase;white-space:nowrap;letter-spacing:-.02em}
+.glitch{text-shadow:-10px 0 rgba(255,0,60,.85),10px 0 rgba(0,220,255,.75)}
+.hl{background:var(--ink);color:#fff;padding:0 .12em}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 5px);mix-blend-mode:multiply;pointer-events:none;z-index:80}
+.grain{position:absolute;inset:-20%;opacity:.12;pointer-events:none;z-index:81;background-image:radial-gradient(rgba(255,255,255,.8) 1px,transparent 1.4px);background-size:4px 4px}
+#cam{position:absolute;inset:0}
+</style></head><body><div id="stage"><div id="cam"></div></div>
+<script src="words.js"></script><script src="core.js"></script><script src="reel2.js"></script></body></html>
