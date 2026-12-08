@@ -127,5 +127,22 @@
     "estilo": "você sabia",
     "paleta": "branco e vermelho",
     "criado_em": "2026-12-07T07:38:08-03:00"
+  },
+  {
+    "id": "2026-12-08-botao-que-converte",
+    "video": "reels/2026-12-08-botao-que-converte.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Ninguém clica no botão? 3 ajustes na sua landing page",
+    "legenda": "Sua landing page tem visita, mas ninguém clica no botão? 👀\nTrês ajustes simples de conversão: um botão só com uma ação clara, um verbo que mostra o ganho (adeus, \"Enviar\") e o botão repetido depois de cada prova.\nQual desses a sua página ainda não tem? Conta aqui 👇\nSalva para revisar a sua e manda para quem está criando um site.\nQuer que a gente revise a sua? Comenta LANDING que eu te mando o briefing.\n#landingpage #webdesign #conversao",
+    "publicar_as": "2026-12-08T19:00:00-03:00",
+    "estilo": "tipografia cinética",
+    "paleta": "preto e dourado",
+    "criado_em": "2026-12-08T07:36:47-03:00",
+    "gatilho": {
+      "palavra": "LANDING",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💛 Aqui está o briefing de landing page: em poucos minutos você me conta o objetivo da página, o público e a ação principal, e eu analiso o botão, o texto e a estrutura para a sua página converter mais.",
+      "botao_texto": "Abrir briefing",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/landing-page"
+    }
   }
 ]
