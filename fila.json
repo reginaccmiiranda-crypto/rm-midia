@@ -156,5 +156,22 @@
     "estilo": "tipografia cinética",
     "paleta": "azul-marinho e coral",
     "criado_em": "2026-12-09T07:39:53-03:00"
+  },
+  {
+    "id": "2026-12-10-antes-do-app",
+    "video": "reels/2026-12-10-antes-do-app.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Antes de pedir um app: 3 perguntas que economizam semanas",
+    "legenda": "Antes de pedir um app, responda estas 3 perguntas. 📱\nProblema, usuário e primeira versão (MVP): com isso claro, o orçamento fica justo e o app sai mais rápido.\nQual dessas perguntas você ainda não sabe responder?\nSalva pra usar no seu próximo projeto e manda pra quem está pensando em criar um app.\nComenta APP que eu te mando o briefing.\n#desenvolvimentodeapps #mvp #rmdesign",
+    "publicar_as": "2026-12-10T19:00:00-03:00",
+    "estilo": "caderno editorial",
+    "paleta": "verde-musgo e creme",
+    "criado_em": "2026-12-10T07:36:13-03:00",
+    "gatilho": {
+      "palavra": "APP",
+      "dm_texto": "Oi, {nome}! Que bom que você quer tirar seu app do papel. 💚 Aqui está o briefing com as 3 perguntas (problema, quem vai usar e o que precisa funcionar na primeira versão). Preenche com calma que eu analiso e te retorno com os próximos passos.",
+      "botao_texto": "Abrir briefing",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/saas"
+    }
   }
 ]
