@@ -184,5 +184,22 @@
     "estilo": "você sabia",
     "paleta": "vinho e rosa",
     "criado_em": "2026-12-11T07:38:06-03:00"
+  },
+  {
+    "id": "2026-12-12-perfil-que-vende",
+    "video": "reels/2026-12-12-perfil-que-vende.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Seu Instagram tem seguidor, mas não tem cliente? 3 ajustes no perfil",
+    "legenda": "Seu Instagram tem seguidor, mas não tem cliente? 👀\nTrês ajustes no perfil: bio que diz o que você faz e para quem, um link só direto pro WhatsApp e destaques que respondem preço, prazo e como contratar.\nQual desses o seu perfil ainda não tem?\nSalva pra revisar o seu e manda pra quem vende pelo Instagram.\nComenta PERFIL que eu te mando o checklist na DM.\n#instagramparanegocios #marketingdigital #rmdesign",
+    "publicar_as": "2026-12-12T19:00:00-03:00",
+    "estilo": "tipografia cinética",
+    "paleta": "branco e vermelho",
+    "criado_em": "2026-12-12T07:38:35-03:00",
+    "gatilho": {
+      "palavra": "PERFIL",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💛 Aqui vai o checklist do perfil que vende: 1) Bio: o que você faz + para quem, em uma frase. 2) Um link só, direto pro seu WhatsApp. 3) Destaques respondendo preço, prazo e como contratar. Se quiser, eu reviso seu perfil e monto a estratégia com você — é só clicar abaixo.",
+      "botao_texto": "Quero meu perfil",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/redes"
+    }
   }
 ]
