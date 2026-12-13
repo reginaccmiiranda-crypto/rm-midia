@@ -201,5 +201,16 @@
       "botao_texto": "Quero meu perfil",
       "botao_url": "https://rmdesign-ia.lovable.app/briefings/redes"
     }
+  },
+  {
+    "id": "2026-12-13-tecnologia-sem-jargao",
+    "video": "reels/2026-12-13-tecnologia-sem-jargao.mp4",
+    "conta": "reginamiranda",
+    "titulo": "Se você não entendeu o técnico, a culpa não é sua: tecnologia boa se explica",
+    "legenda": "Saiu de uma reunião sem entender nada? A culpa não é sua.\nEu aprendi a trocar jargão por frase simples: em vez de \"integração via API\", digo \"seu site responde o cliente sozinho\". Quando fica claro, a pessoa entende, decide e confia.\nVocê já se sentiu perdida numa conversa assim? Me conta aqui embaixo 👇\nSalva para lembrar e manda para quem precisa ouvir isso.\n#mulheresnatecnologia #tecnologiasemjargao #comunicacao",
+    "publicar_as": "2026-12-13T19:00:00-03:00",
+    "estilo": "neon HUD",
+    "paleta": "roxo e lima",
+    "criado_em": "2026-12-13T07:36:15-03:00"
   }
 ]
