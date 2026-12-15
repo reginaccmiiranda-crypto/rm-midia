@@ -223,5 +223,22 @@
     "estilo": "caderno editorial",
     "paleta": "creme e terracota",
     "criado_em": "2026-12-14T07:34:47-03:00"
+  },
+  {
+    "id": "2026-12-15-site-no-celular",
+    "video": "reels/2026-12-15-site-no-celular.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Seu site abre bem no celular?",
+    "legenda": "Seu site abre bem no celular? 📱\nTexto minúsculo, botão cortado e página lenta fazem a pessoa fechar a aba antes de te conhecer. Na RM Design, todo site nasce pensando na tela pequena primeiro: site responsivo, mobile first e rápido.\nVocê já testou o seu site pelo celular hoje?\nSalva este post e compartilha com quem tem site. Comenta CELULAR que eu te mando o checklist.\n#sitesresponsivos #webdesign #mobilefirst",
+    "publicar_as": "2026-12-15T19:00:00-03:00",
+    "estilo": "você sabia",
+    "paleta": "preto e dourado",
+    "criado_em": "2026-12-15T07:37:55-03:00",
+    "gatilho": {
+      "palavra": "CELULAR",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💛 Aqui está o checklist rápido para testar seu site no celular: 1) o texto dá para ler sem dar zoom? 2) os botões são fáceis de tocar com o dedo? 3) a página abre rápido no 4G? 4) nada fica cortado ou fora da tela? Se alguma resposta foi \"não\", me conta no briefing que eu te ajudo a deixar seu site redondinho no celular.",
+      "botao_texto": "Quero meu site",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/site-institucional"
+    }
   }
 ]
