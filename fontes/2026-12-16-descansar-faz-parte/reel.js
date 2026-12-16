@@ -20,7 +20,7 @@ const cut = (i) => sfx(T[i], "whoosh", .6);
 
 // 1 EU ACHAVA QUE / DESCANSAR
 { const L = scene(PAPER, 0), t = T[0];
-  const a = word(L, "EU ACHAVA QUE", { cls: "W", size: 118, top: 760 }); whip(a, t + .02, -1, .25, 900);
+  const a = word(L, "EU ACHAVA QUE", { cls: "W", size: 118, top: 760 }); whip(a.parentNode, t + .02, -1, .25, 900);
   const b = word(L, "DESCANSAR", { size: 235, top: 1020, color: INK }); slam(b, t + .3);
   const u = mk("div", "abs", `left:110px;top:1170px;width:860px;height:30px;background:${CY};transform-origin:0 50%;transform:scaleX(0)`, "", L);
   A(u, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], t + .7, .3, E.inOut); sfx(t + .7, "pop", .5); }
@@ -47,7 +47,7 @@ const cut = (i) => sfx(T[i], "whoosh", .6);
   A(star, [{ transform: "scale(0) rotate(-90deg)" }, { transform: "scale(1) rotate(0)" }], t + .35, .4, E.back);
   A(star, [{ rotate: "0deg" }, { rotate: "25deg" }], t + .75, 1.2, E.lin); sfx(t + .35, "impact", .6);
   const a = word(L, "DESCANSADA,", { size: 185, top: 640, color: INK }); slam(a, t + .02, 2);
-  const b = word(L, "EU CRIO.", { cls: "W", size: 190, top: 1210, color: INK }); whip(b, t + .4, 1, .25, 900); }
+  const b = word(L, "EU CRIO.", { cls: "W", size: 190, top: 1210, color: INK }); whip(b.parentNode, t + .4, 1, .25, 900); }
 // 6 PAUSA / ≠ PREGUIÇA
 { const L = scene(INK, 5), t = T[5]; cut(5);
   const a = word(L, "PAUSA", { size: 440, top: 760, color: PAPER }); slam(a, t + .02);
@@ -58,7 +58,7 @@ const cut = (i) => sfx(T[i], "whoosh", .6);
   A(glow, [{ opacity: 0, transform: "scale(.6)" }, { opacity: 1, transform: "scale(1)" }], t + .05, .5);
   const fl = mk("div", "abs", "left:-200px;top:958px;width:1480px;height:6px;background:linear-gradient(90deg,transparent,#fff,transparent);box-shadow:0 0 30px 8px rgba(25,211,230,.9);transform:scaleX(0)", "", L);
   A(fl, [{ transform: "scaleX(0)", opacity: 1 }, { transform: "scaleX(1)", opacity: 1, offset: .5 }, { transform: "scaleX(1.2)", opacity: 0 }], t + .07, .8, E.out);
-  const p = word(L, "PARTE DO", { cls: "W", size: 130, top: 760, color: PAPER }); whip(p, t + .1, -1, .25, 900);
+  const p = word(L, "PARTE DO", { cls: "W", size: 130, top: 760, color: PAPER }); whip(p.parentNode, t + .1, -1, .25, 900);
   const lg = word(L, "PROCESSO", { size: 225, top: 1010, color: "#fff", css: "font-style:italic;text-shadow:0 0 40px rgba(25,211,230,.9),0 0 90px rgba(25,211,230,.6)" });
   chars(lg).forEach((c, i) => A(c, [{ transform: "scaleY(0) translateY(80px)", opacity: 0 }, { transform: "none", opacity: 1 }], t + .25 + i * .05, .35, E.back));
   sfx(t + .8, "shine", .5); }
