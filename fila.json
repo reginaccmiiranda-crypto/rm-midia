@@ -251,5 +251,22 @@
     "estilo": "tipografia cinética",
     "paleta": "grafite e ciano",
     "criado_em": "2026-12-16T07:39:16-03:00"
+  },
+  {
+    "id": "2026-12-17-automacoes-simples",
+    "video": "reels/2026-12-17-automacoes-simples.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Responde a mesma mensagem 20 vezes por dia? 3 automações simples",
+    "legenda": "Você responde a mesma mensagem 20 vezes por dia? 😮‍💨\nResposta automática com preço e horário, agendamento sozinho e lembrete antes do atendimento: três automações simples que devolvem horas da sua semana.\nQual dessas mais faria falta no seu negócio hoje?\nSalva pra lembrar e manda pra quem vive no WhatsApp respondendo cliente.\nComenta AUTOMATIZA que eu te mando qual cabe na sua empresa.\n#automacao #atendimento #pequenosnegocios",
+    "publicar_as": "2026-12-17T19:00:00-03:00",
+    "estilo": "caderno editorial",
+    "paleta": "azul-marinho e coral",
+    "criado_em": "2026-12-17T07:36:30-03:00",
+    "gatilho": {
+      "palavra": "AUTOMATIZA",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💙 Aqui vão as 3 automações do vídeo: 1) resposta automática com preço, horário e link; 2) agendamento online que encaixa o cliente sozinho; 3) lembrete automático antes do horário. Me conta pelo botão abaixo como é seu atendimento hoje que eu te digo qual delas começar.",
+      "botao_texto": "Quero automatizar",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/automacoes"
+    }
   }
 ]
