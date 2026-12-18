@@ -1,6 +1,6 @@
 // Neon HUD em verde-musgo e creme: "a palavra mais difícil"
 const T = TIMES, END = T.end, Y = "#f8edc8", P = "#b4d455";
-const layer = (t0, t1) => { const L = mk("div", "L"); vis(L, t0, t1, t0 ? .1 : .001, .1); if (t0) sfx(t0 - .12, "whoosh", .6); return L; };
+const layer = (t0, t1) => { const L = mk("div", "L"); vis(L, t0 || -1, t1, .1, .1); if (t0) sfx(t0 - .12, "whoosh", .6); return L; };
 const caption = (L, text, t) => { const c = mk("div", "cap", "", "", L); typer(c, text, t, 36, false); return c; };
 function neonIn(el, t, d = .4) {
   A(el, [{ opacity: 0, filter: "blur(24px)", transform: "translate(-50%,-50%) scale(1.25)" }, { opacity: 1, filter: "blur(0)", transform: "translate(-50%,-50%) scale(1)" }], t, d, E.out);
@@ -29,7 +29,8 @@ const popIn = (el, t, x = "") => { A(el, [{ opacity: 0, transform: x + " scale(.
   caption(L, "O que a [tecnologia] me ensinou:", 0);
   comet(L, "M-40 560 L 540 560", 0, .22, P, 5, .3); comet(L, "M1120 700 L 540 700", 0, .22, Y, 5, .3);
   flash(.22, Y, .3, .2);
-  neonIn(big(L, "A PALAVRA", "gw", 150, 480), .18, .3); neonIn(big(L, "MAIS", "gw", 150, 635), .34, .3); neonIn(big(L, "DIFÍCIL", "gy", 205, 815), .6, .35);
+  [["A PALAVRA", "gw", 150, 480, 0], ["MAIS", "gw", 150, 635, .12], ["DIFÍCIL", "gy", 205, 815, .24]].forEach(([w, c, z, y, t]) => { const e = big(L, w, c, z, y, "opacity:1"); A(e, [{ transform: "translate(-50%,-50%) scale(1.14)" }, { transform: "translate(-50%,-50%) scale(1)" }], t, .4, E.back); });  // visível já no quadro 0 (capa)
+  const dz = L.querySelectorAll(".H")[2]; A(dz, [{ opacity: 1 }, { opacity: .45 }, { opacity: 1 }, { opacity: .7 }, { opacity: 1 }], .6, .35, E.lin); sfx(.02, "impact", .6); sfx(.6, "zap", .5);
   ["debug", "deploy", "framework"].forEach((w, i) => {
     const t = 1.45 + i * .28, n = mk("div", "node row", `left:190px;top:${990 + i * 135}px;width:700px;opacity:0`, `<span>${w}</span><b class="gp">✕</b>`, L); slideIn(n, t);
     const x = n.querySelector("b"); vis(x, T.ing - .05 + i * .13); sfx(T.ing - .05 + i * .13, "click", .8);
@@ -37,8 +38,8 @@ const popIn = (el, t, x = "") => { A(el, [{ opacity: 0, transform: x + " scale(.
     A(ln, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], T.ing - .05 + i * .13, .2, E.out);
   }); sfx(0, "riser", .3); }
 // 2 NÃO em tela creme
-{ const L = layer(T.nao, T.eu); L.style.background = Y;
-  const a = big(L, "Foi:", "", 130, 560, "color:#4a5c28;text-transform:none"), b = big(L, "NÃO.", "", 390, 860, "color:#1a2410");
+{ const L = layer(T.nao, T.eu); L.style.background = Y; L.style.zIndex = 61;
+  const a = big(L, "Foi:", "", 130, 560, "color:#4a5c28;text-transform:none"), b = big(L, "NÃO.", "", 335, 850, "color:#1a2410");
   [[a, T.nao + .03, "pop"], [b, T.naoW - .05, "impact"]].forEach(([e, t, s]) => { A(e, [{ opacity: 0, transform: "translate(-50%,-50%) scaleX(2.6)", filter: "blur(12px)" }, { opacity: 1, transform: "translate(-50%,-50%) scaleX(1)", filter: "blur(0)" }], t, .35, E.out); sfx(t, s, .7); });
   const u = mk("div", "abs", "left:130px;top:1070px;width:820px;height:26px;background:#7f9a35;transform-origin:left;transform:scaleX(0)", "", L); A(u, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], T.naoW + .2, .3, E.out); sfx(T.naoW + .2, "swish", .5);
 }
@@ -56,9 +57,9 @@ const popIn = (el, t, x = "") => { A(el, [{ opacity: 0, transform: x + " scale(.
 { const L = layer(T.metade, T.hoje);
   caption(L, "E o [resultado]?", T.metade);
   neonIn(big(L, "TUDO PELA", "gw", 140, 470), T.metade + .1, .3);
-  const t = T.metW; [["inset(0 0 50% 0)", -1], ["inset(50% 0 0 0)", 1]].forEach(([c, s]) => { const m = big(L, "METADE", "gy", 215, 680, `clip-path:${c}`); vis(m, t - .05);
+  const t = T.metW; [["inset(0 0 50% 0)", -1], ["inset(50% 0 0 0)", 1]].forEach(([c, s]) => { const m = big(L, "METADE", "gy", 188, 680, `clip-path:${c}`); vis(m, t - .05);
     A(m, [{ transform: "translate(-50%,-50%)" }, { transform: `translate(calc(-50% + ${s * 26}px),calc(-50% + ${s * 9}px))` }], t + .22, .2, E.back); }); sfx(t - .05, "zap", .5); sfx(t + .22, "slash", .7);
-  ["tela", "ajuste", "prazo"].forEach((w, i) => { const t = T.metade + .3 + i * .16, y = 900 + i * 150, n = mk("div", "abs mono", `left:130px;top:${y}px;width:820px;font-size:42px;color:${Y};opacity:0`, `${w}<div style="margin-top:14px;height:30px;border:3px solid ${Y};border-radius:10px"><div style="height:100%;width:50%;background:${P};box-shadow:0 0 16px ${P};transform-origin:left"></div></div>`, L); slideIn(n, t); A(n.querySelector("div div"), [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], t + .1, .6, E.out); }); }
+  ["tela", "ajuste", "prazo"].forEach((w, i) => { const t = T.metade + .3 + i * .16, y = 900 + i * 150, n = mk("div", "abs mono", `left:130px;top:${y}px;width:820px;font-size:42px;color:${Y};opacity:0`, `${w}<div style="margin-top:14px;height:30px;border:3px solid ${Y};border-radius:10px"><div style="height:100%;width:50%;background:${P};box-shadow:0 0 16px ${P};transform-origin:left"></div></div>`, L); slideIn(n, t); A(n.firstElementChild.firstElementChild, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], t + .1, .6, E.out); }); }
 // 5 três perguntas
 { const L = layer(T.hoje, T.se);
   caption(L, "[Hoje] eu faço diferente:", T.hoje);
@@ -78,7 +79,7 @@ const popIn = (el, t, x = "") => { A(el, [{ opacity: 0, transform: x + " scale(.
 { const L = layer(T.salva, END);
   const bk = svg(220, 280, `<path d="M20 15 H200 V265 L110 195 L20 265 Z" fill="rgba(180,212,85,.0)" stroke="${P}" stroke-width="12" stroke-linejoin="round" style="filter:drop-shadow(0 0 16px ${P})"/>`, "left:430px;top:350px", L), pt = bk.querySelector("path");
   draw(pt, T.salva, .5, E.inOut); A(pt, [{ fill: "rgba(180,212,85,0)" }, { fill: P }], T.salva + .55, .2); sfx(T.salva + .55, "ding", .9);
-  neonIn(big(L, "SALVA", "gy", 240, 790), T.salva + .08, .3); neonIn(big(L, "PRA LEMBRAR", "gw", 118, 980), T.salva + .5, .3);
+  neonIn(big(L, "SALVA", "gy", 240, 790), T.salva + .08, .3); neonIn(big(L, "PRA LEMBRAR", "gw", 108, 980), T.salva + .5, .3);
   const n = mk("div", "node", "left:540px;top:1120px;font-size:44px;opacity:0;transform:translateX(-50%)", "Dizer não também é entregar bem", L); n.style.fontSize = "42px";
   A(n, [{ opacity: 0, clipPath: "inset(-20px 50% -20px 50%)" }, { opacity: 1, clipPath: "inset(-20px -20px -20px -20px)" }], T.salva + .95, .4, E.inOut); sfx(T.salva + .95, "blip", .6);
   vis(mk("div", "C mono", "top:1270px;font-size:36px;color:#f8edc8", "Régina Miranda", L), T.salva + 1.3, null, .2);
