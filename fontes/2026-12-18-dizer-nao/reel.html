@@ -1,0 +1,23 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>neon</title>
+<link rel="stylesheet" href="base.css">
+<style>
+:root{--y:#f8edc8;--p:#b4d455;--w:#fffaf0;--d:#1a2410}
+#stage{background:radial-gradient(ellipse at 50% 42%,#3d4d24,#222d14 60%,#11180a)}
+.grid{position:absolute;inset:0;background-image:radial-gradient(rgba(248,237,200,.17) 1.6px,transparent 2px);background-size:44px 44px;-webkit-mask:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+.H{font-family:Archivo;text-transform:uppercase;line-height:.98;white-space:nowrap;letter-spacing:-.01em}
+.gy{color:var(--y);text-shadow:0 0 10px rgba(248,237,200,.8),0 0 34px rgba(248,225,150,.55),0 0 80px rgba(248,225,150,.35)}
+.gw{color:var(--w);text-shadow:0 0 10px rgba(255,250,240,.6),0 0 34px rgba(220,240,160,.4)}
+.gp{color:var(--p);text-shadow:0 0 10px rgba(180,212,85,.9),0 0 34px rgba(180,212,85,.6),0 0 80px rgba(180,212,85,.35)}
+.mono{font-family:Mono;font-weight:500}
+.cap{position:absolute;left:70px;top:230px;font:600 44px Inter;color:#f6f2e4}
+mark{background:var(--y);color:var(--d);padding:0 .18em;box-shadow:0 0 18px rgba(248,237,200,.5)}
+.node{position:absolute;padding:24px 32px;border:3px solid var(--y);border-radius:16px;font:700 42px Mono;color:var(--y);box-shadow:0 0 18px rgba(248,237,200,.4),inset 0 0 14px rgba(248,237,200,.14);background:rgba(22,30,13,.94);white-space:nowrap}
+.row{display:flex;justify-content:space-between;align-items:center}
+.hud{position:absolute;font:500 22px Mono;color:rgba(248,237,200,.6);letter-spacing:.08em;z-index:60}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 60%,rgba(0,0,0,.55));pointer-events:none;z-index:59}
+.kara{position:absolute;left:90px;right:90px;top:1480px;text-align:center;font:800 58px/1.25 Inter;color:#fff;z-index:70;text-shadow:0 3px 12px rgba(0,0,0,.9)}
+.kara span{padding:0 .12em;border-radius:10px}
+.kara .on{color:var(--d);background:var(--y);text-shadow:none}
+.kara.inv{color:var(--d);text-shadow:none}.kara.inv .on{background:var(--d);color:var(--y)}
+</style></head><body><div id="stage"><div class="grid"></div><div class="vig"></div></div>
+<script src="times.js"></script><script src="core.js"></script><script src="reel.js"></script></body></html>
