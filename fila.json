@@ -279,5 +279,22 @@
     "estilo": "neon HUD",
     "paleta": "verde-musgo e creme",
     "criado_em": "2026-12-18T07:37:38-03:00"
+  },
+  {
+    "id": "2026-12-19-pedido-curto",
+    "video": "reels/2026-12-19-pedido-curto.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "A IA erra mais quando o pedido é curto: 4 partes de um bom prompt",
+    "legenda": "A IA te entrega texto genérico? Olha o tamanho do seu pedido. 👀\nUm bom prompt tem 4 partes: papel, contexto, tarefa e formato. Com elas, a inteligência artificial para de chutar e escreve com a cara do seu negócio.\nO que você mais pede pra IA hoje: post, legenda ou resposta pra cliente?\nSalva pra usar no próximo pedido e manda pra quem vive brigando com a IA.\nComenta PROMPT que eu te mando o modelo pronto.\n#inteligenciaartificial #prompt #pequenosnegocios",
+    "publicar_as": "2026-12-19T19:00:00-03:00",
+    "estilo": "você sabia",
+    "paleta": "roxo e lima",
+    "criado_em": "2026-12-19T07:38:19-03:00",
+    "gatilho": {
+      "palavra": "PROMPT",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💜 Aqui vai o modelo, é só copiar e preencher:\n\nPapel: Você é [profissão] com experiência em [área].\nContexto: Eu vendo [produto ou serviço] para [quem compra].\nTarefa: Escreva [o que você quer] para [objetivo].\nFormato: Até [tamanho], tom [leve, direto, acolhedor], terminando com [convite].\n\nSe quiser uma IA trabalhando dentro do seu negócio, me conta pelo botão abaixo o que você precisa.",
+      "botao_texto": "Quero IA no negócio",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/solucoes-ia"
+    }
   }
 ]
