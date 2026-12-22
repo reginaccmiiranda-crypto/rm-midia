@@ -318,5 +318,22 @@
     "estilo": "caderno editorial",
     "paleta": "branco e vermelho",
     "criado_em": "2026-12-21T07:36:03-03:00"
+  },
+  {
+    "id": "2026-12-22-cliente-sumiu",
+    "video": "reels/2026-12-22-cliente-sumiu.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Seu cliente sumiu e ninguém percebeu? Um CRM simples resolve",
+    "legenda": "Seu cliente sumiu e ninguém percebeu? 👀\nÀs vezes não é o preço: é o esquecimento. Um CRM simples transforma cada contato em um card com etapa, próximo passo e data de retorno — e te mostra todo dia quem chamar.\nQuantos orçamentos estão parados aí agora?\nSalva pra organizar seus contatos e manda pra quem vive esquecendo de responder.\nComenta CRM que eu te mando o link. 💬\n#crm #vendas #pequenosnegocios",
+    "publicar_as": "2026-12-22T19:00:00-03:00",
+    "estilo": "neon HUD",
+    "paleta": "grafite e ciano",
+    "criado_em": "2026-12-22T07:35:43-03:00",
+    "gatilho": {
+      "palavra": "CRM",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💙 Aqui está o link pra me contar como funciona seu atendimento hoje: eu monto um CRM do tamanho do seu negócio, com etapas, lembretes de retorno e nenhum orçamento esquecido. Responde o briefing que eu te retorno rapidinho!",
+      "botao_texto": "Quero meu CRM",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/crm"
+    }
   }
 ]
