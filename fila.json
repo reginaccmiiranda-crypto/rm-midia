@@ -346,5 +346,22 @@
     "estilo": "você sabia",
     "paleta": "preto e dourado",
     "criado_em": "2026-12-23T07:35:49-03:00"
+  },
+  {
+    "id": "2026-12-24-onboarding-app",
+    "video": "reels/2026-12-24-onboarding-app.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Cliente cria conta no seu app e nunca mais volta? 3 ajustes nos primeiros minutos",
+    "legenda": "Cliente cria conta no seu app e some? O problema quase sempre está nos primeiros minutos.\nOnboarding de SaaS: tela de boas-vindas com um único próximo passo, exemplos prontos em vez de tela vazia e um lembrete do que falta pra terminar.\nQual desses ajustes o seu app ainda não tem?\nSalva pra revisar o seu app e manda pra quem está criando um SaaS.\nComenta ENTRADA que eu te mando o briefing.\n#saas #ux #onboarding",
+    "publicar_as": "2026-12-24T19:00:00-03:00",
+    "estilo": "tipografia cinética",
+    "paleta": "azul-marinho e coral",
+    "criado_em": "2026-12-24T07:38:49-03:00",
+    "gatilho": {
+      "palavra": "ENTRADA",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💛 Aqui está o briefing para a gente pensar juntos a primeira experiência do seu app: boas-vindas, primeiros passos e lembretes. Responde com calma e eu te retorno com as ideias.",
+      "botao_texto": "Abrir briefing SaaS",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/saas"
+    }
   }
 ]
