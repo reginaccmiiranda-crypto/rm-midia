@@ -374,5 +374,22 @@
     "estilo": "caderno editorial",
     "paleta": "verde-musgo e creme",
     "criado_em": "2026-12-25T07:34:38-03:00"
+  },
+  {
+    "id": "2026-12-26-briefing-do-site",
+    "video": "reels/2026-12-26-briefing-do-site.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Antes de pedir orçamento de site, tenha 3 respostas prontas",
+    "legenda": "Um site bom começa antes do design. 👀\nAntes de pedir orçamento, responda: quem é seu cliente ideal, o que ele precisa fazer no site (comprar, agendar ou chamar no WhatsApp) e quais exemplos você gosta — e por quê. Briefing claro = projeto mais rápido e mais certeiro.\nQual dessas três perguntas é a mais difícil pra você responder?\nSalva pra usar antes do seu próximo projeto e manda pra quem está pensando em ter um site. Comenta BRIEFING que eu te mando meu roteiro.\n#sitesprofissionais #webdesign #briefing",
+    "publicar_as": "2026-12-26T19:00:00-03:00",
+    "estilo": "você sabia",
+    "paleta": "creme e terracota",
+    "criado_em": "2026-12-26T07:39:43-03:00",
+    "gatilho": {
+      "palavra": "BRIEFING",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💛 Aqui está o meu roteiro de briefing para site: são as perguntas que eu faço antes de começar qualquer projeto (cliente ideal, ação principal e referências). Preenche no link abaixo que eu já te respondo com os próximos passos!",
+      "botao_texto": "Abrir roteiro",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/site-institucional"
+    }
   }
 ]
