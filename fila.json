@@ -441,5 +441,22 @@
     "estilo": "você sabia",
     "paleta": "creme e terracota",
     "criado_em": "2026-12-30T07:38:42-03:00"
+  },
+  {
+    "id": "2026-12-31-marca-sem-cara",
+    "video": "reels/2026-12-31-marca-sem-cara.mp4",
+    "conta": "rmdesign.dev",
+    "titulo": "Sua marca muda de cara a cada post? 3 sinais de que falta identidade visual",
+    "legenda": "Sua marca muda de cara a cada post? 👀\nCor diferente em cada arte, logo que some quando fica pequeno e cliente que não te reconhece sem ler o nome: são sinais de que falta identidade visual. Identidade é um sistema de cores, fontes e regras que se repetem.\nQual desses 3 sinais você já viu na sua marca?\nComenta MARCA que eu te mando o briefing de identidade visual. Salva e manda para quem está montando a marca agora.\n#identidadevisual #branding #designdemarca",
+    "publicar_as": "2026-12-31T19:00:00-03:00",
+    "estilo": "tipografia cinética",
+    "paleta": "preto e dourado",
+    "criado_em": "2026-12-31T07:35:15-03:00",
+    "gatilho": {
+      "palavra": "MARCA",
+      "dm_texto": "Oi, {nome}! Que bom que você comentou 💛 Aqui está o briefing de identidade visual: responde com calma e, com isso, eu já consigo te mostrar o caminho para a sua marca ficar com a mesma cara em todo lugar.",
+      "botao_texto": "Abrir briefing",
+      "botao_url": "https://rmdesign-ia.lovable.app/briefings/identidade-visual"
+    }
   }
 ]
